@@ -81,9 +81,16 @@
             delete the debate or your account.
           </li>
           <li>
-            <strong>Unsaved debates.</strong> A debate you do not save is not added to
-            your History. The content is still processed to generate the reply (see
-            section 4).
+            <strong>Screenshots you choose for topic extraction.</strong> If you pick a
+            screenshot from your photo library, the image is uploaded to our API and
+            forwarded to a third-party vision model to read the visible text and suggest
+            debatable topics. We do not store the image or keep a copy after the request
+            completes.
+          </li>
+          <li>
+            <strong>Content reports.</strong> If you report an AI reply, we store the
+            reported text, the reason you chose, the topic, the model name and the time of
+            the report so we can review it and enforce our rules.
           </li>
         </ul>
 
@@ -147,6 +154,16 @@
           AI output can be inaccurate, incomplete, biased or offensive. It is presented
           as debate, not as fact or professional advice. See the Terms of Service.
         </p>
+        <p>
+          If you turn on “Latest info”, we send web-search queries derived from your
+          topic to a third-party search provider (Tavily) to retrieve recent sources.
+          The topic and those queries are shared with the search provider, and the
+          sources are shown in the App and cited in AI replies.
+        </p>
+        <p>
+          If you use screenshot extraction, the selected image is sent to our API and
+          then to a third-party vision model only to read its text and propose topics.
+        </p>
 
         <h2>5. Who we share information with</h2>
         <table>
@@ -177,6 +194,11 @@
               <td>AI model provider</td>
               <td>Generating debate replies</td>
               <td>Topic, persona settings, debate messages and text you type</td>
+            </tr>
+            <tr>
+              <td>Search provider (Tavily)</td>
+              <td>Retrieving recent sources when “Latest info” is on</td>
+              <td>The topic and topic-derived search queries</td>
             </tr>
             <tr>
               <td>Hosting and infrastructure providers</td>
@@ -224,6 +246,14 @@
             <tr>
               <td>Server logs</td>
               <td>Up to 30 days for security and troubleshooting</td>
+            </tr>
+            <tr>
+              <td>Screenshots</td>
+              <td>Not stored; processed in memory for the extraction request</td>
+            </tr>
+            <tr>
+              <td>Content reports</td>
+              <td>Kept until the report is reviewed and resolved</td>
             </tr>
           </tbody>
         </table>
@@ -353,6 +383,12 @@
             <tr>
               <td>User Content</td>
               <td>Other user content (saved debates)</td>
+              <td>App Functionality</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td>User Content</td>
+              <td>Photos or Videos (a screenshot you choose for topic extraction)</td>
               <td>App Functionality</td>
               <td>No</td>
             </tr>
