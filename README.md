@@ -11,6 +11,16 @@ published with GitHub Pages.
 | Support | https://jackygu2006.github.io/prosandcons-legal/support.html |
 | EULA | https://jackygu2006.github.io/prosandcons-legal/eula.html |
 
+Localized (简体中文 / 繁體中文):
+
+| Page | 简体中文 | 繁體中文 |
+|---|---|---|
+| Hub | `…/index.zh-Hans.html` | `…/index.zh-Hant.html` |
+| Privacy Policy | `…/privacy.zh-Hans.html` | `…/privacy.zh-Hant.html` |
+| Support | `…/support.zh-Hans.html` | `…/support.zh-Hant.html` |
+
+The English Terms of Service and EULA are shared by all three languages for now.
+
 ## App Store Connect 填什么
 
 | 字段 | 填 |
@@ -23,7 +33,9 @@ published with GitHub Pages.
 App Privacy 建议选择（均为 **Data linked to you**，用途 **App Functionality**，**不用于跟踪**）：
 
 - Contact Info → Email Address
+- Contact Info → Name
 - Identifiers → User ID
+- Identifiers → Device ID (RevenueCat / IDFV)
 - Purchases → Purchase History
 - Usage Data → Product Interaction
 - User Content → Other User Content
