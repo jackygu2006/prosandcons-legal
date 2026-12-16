@@ -92,25 +92,6 @@ nav.top a[aria-current="page"] {
   text-underline-offset: 3px;
 }
 
-nav.lang {
-  margin-top: 10px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px 14px;
-  font-size: 13px;
-}
-
-nav.lang a {
-  color: var(--muted);
-  text-decoration: none;
-}
-
-nav.lang a:hover,
-nav.lang a[aria-current="true"] {
-  color: var(--ink);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
 
 main {
   background: var(--card);
